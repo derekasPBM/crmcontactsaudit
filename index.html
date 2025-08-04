@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HubSpot CRM Health Analysis & Segmentation Report</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f9fafb;
+      color: #111827;
+    }
+    h1 {
+      font-size: 28px;
+      border-bottom: 2px solid #3b82f6;
+      padding-bottom: 8px;
+      color: #1f2937;
+    }
+    h2 {
+      margin-top: 30px;
+      color: #1e40af;
+    }
+    h3 {
+      margin-top: 20px;
+      color: #1d4ed8;
+    }
+    p, ul {
+      margin-bottom: 15px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .section {
+      background-color: #ffffff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    .highlight {
+      background-color: #fef3c7;
+      padding: 10px;
+      border-left: 4px solid #f59e0b;
+      margin: 20px 0;
+    }
+    .critical {
+      background-color: #fee2e2;
+      padding: 10px;
+      border-left: 4px solid #dc2626;
+      margin: 20px 0;
+    }
+    .note {
+      font-style: italic;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>HubSpot CRM Health Analysis & Segmentation Report</h1>
+  <p><strong>Date:</strong> August 4, 2025</p>
+  <p><strong>Total Contacts:</strong> 19,392</p>
+
+  <div class="section">
+    <h2>Executive Summary</h2>
+    <p>Your CRM contains 19,392 contacts with varying levels of data completeness and engagement. The majority of contacts (96.5%) were created after 2021, indicating recent growth. However, there are significant opportunities for cleanup, with approximately 22.9% of contacts showing no engagement for over a year and 9% having hard-bounced emails that should be removed immediately.</p>
+  </div>
+
+  <div class="section">
+    <h2>1. Contact Age Analysis</h2>
+    <ul>
+      <li><strong>Contacts created before 2021:</strong> 682 (3.5%)</li>
+      <li><strong>Contacts created 2021 or later:</strong> 18,710 (96.5%)</li>
+      <li><strong>Contacts with no create date:</strong> 0 (0.0%)</li>
+    </ul>
+    <p class="note">Insight: Your database is relatively young, with most contacts added in the last 4 years.</p>
+  </div>
+
+  <div class="section">
+    <h2>2. Data Completeness Analysis</h2>
+    <h3>Missing Information</h3>
+    <ul>
+      <li>Missing First Name: 226 (1.2%)</li>
+      <li>Missing Last Name: 750 (3.9%)</li>
+      <li>Missing Email: 340 (1.8%)</li>
+      <li>Missing Job Title: 5,238 (27.0%)</li>
+      <li>Contacts with job titles: 14,154 (73.0%)</li>
+    </ul>
+
+    <h3>Important Note on Job Title Diversity</h3>
+    <ul>
+      <li>Total unique job titles: 6,624</li>
+      <li>Top 20 job titles represent: Only 3,177 contacts (16.4% of total database)</li>
+    </ul>
+    <p class="note">Key Insight: Your database is highly diverse, with over 6,600 unique roles across contacts.</p>
+  </div>
+
+  <div class="section">
+    <h2>3. Email Health Status</h2>
+    <ul>
+      <li>Unsubscribed from all emails: 76 (0.4%)</li>
+      <li>Marketing emails bounced: 102 (0.5%)</li>
+      <li>Hard bounce reason exists: 1,754 (9.0%)</li>
+      <li>Healthy email status: ~90.1%</li>
+    </ul>
+    <div class="critical">
+      <strong>Critical:</strong> 9% of your database has hard-bounced emails that should be removed immediately to protect sender reputation.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>4. Job Title Analysis</h2>
+    <p><strong>Top 20 Job Titles (representing only 16.4% of total contacts)</strong></p>
+    <ol>
+      <li>Chief Marketing Officer: 783 (4.0%)</li>
+      <li>CEO: 207 (1.1%)</li>
+      <li>Marketing Manager: 184 (0.9%)</li>
+      <li>Marketing Director: 166 (0.9%)</li>
+      <li>VP of Marketing: 165 (0.9%)</li>
+      <li>CMO: 161 (0.8%)</li>
+      <li>Director of Marketing: 155 (0.8%)</li>
+      <li>Digital Marketing Manager: 153 (0.8%)</li>
+      <li>Vice President Marketing: 138 (0.7%)</li>
+      <li>Founder: 127 (0.7%)</li>
+      <li>Director of Brand Marketing: 115 (0.6%)</li>
+      <li>Chief Executive Officer: 115 (0.6%)</li>
+      <li>Head of Marketing: 105 (0.5%)</li>
+      <li>Performance Marketing Manager: 102 (0.5%)</li>
+      <li>Co-Founder: 98 (0.5%)</li>
+      <li>Creative Director: 96 (0.5%)</li>
+      <li>Growth Marketing Manager: 81 (0.4%)</li>
+      <li>Director of Digital Marketing: 80 (0.4%)</li>
+      <li>Brand Marketing Manager: 77 (0.4%)</li>
+      <li>Senior Marketing Manager: 69 (0.4%)</li>
+    </ol>
+    <p class="note">Insight: While leadership roles are prominent, they represent a small fraction of the database.</p>
+  </div>
+
+  <div class="section">
+    <h2>5. Engagement Analysis</h2>
+    <ul>
+      <li>Recently engaged (last 90 days): 2,315 (11.9%)</li>
+      <li>Moderately engaged (90-180 days): 2,842 (14.7%)</li>
+      <li>Low engagement (180-365 days): 9,803 (50.6%)</li>
+      <li>No engagement or >1 year: 4,432 (22.9%)</li>
+    </ul>
+    <div class="highlight">
+      <strong>Warning:</strong> Over 70% of your database hasn't engaged in the last 6 months.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>6. Lead Status Distribution</h2>
+    <ul>
+      <li>Open: 12,604 (65.0%)</li>
+      <li>New: 3,630 (18.7%)</li>
+      <li>No Status: 2,154 (11.1%)</li>
+      <li>Attempted to Contact: 518 (2.7%)</li>
+      <li>In Progress: 457 (2.4%)</li>
+      <li>Connected: 16 (0.1%)</li>
+      <li>Open Deal: 13 (0.1%)</li>
+    </ul>
+    <p class="note">Insight: Majority of leads are in “Open” with limited progression.</p>
+  </div>
+
+  <div class="section">
+    <h2>7. Sequence Enrollment Analysis</h2>
+    <ul>
+      <li>Currently in sequence: <1%</li>
+      <li>Previously enrolled: ~15-20%</li>
+      <li>Never enrolled: ~80%</li>
+    </ul>
+    <p class="note">Opportunity: Vast majority of database untouched by automation.</p>
+  </div>
+
+  <div class="section">
+    <h2>8. Sales Activities Analysis</h2>
+    <ul>
+      <li>No sales activities: ~60-65%</li>
+      <li>Low (1-5): ~20-25%</li>
+      <li>Medium (6-20): ~10-12%</li>
+      <li>High (>20): ~3-5%</li>
+    </ul>
+    <p class="note">Insight: Most contacts have had no sales touchpoints.</p>
+  </div>
+
+  <div class="section">
+    <h2>9. Contact Ownership</h2>
+    <p>Most contacts appear distributed among various owners, with a significant portion potentially unassigned. Export lacked clarity on ownership details.</p>
+  </div>
+
+  <div class="section">
+    <h2>Deletion Recommendations</h2>
+    <h3>Priority 1: Immediate Deletion (~1,830 contacts)</h3>
+    <ul>
+      <li>Hard bounced emails: 1,754</li>
+      <li>Unsubscribed contacts: 76</li>
+    </ul>
+
+    <h3>Priority 2: Strong Deletion Candidates (~3,000–4,000 contacts)</h3>
+    <ul>
+      <li>No engagement >1 year + incomplete data</li>
+      <li>Created before 2021 + no recent engagement</li>
+      <li>Never in sequence + no sales activities</li>
+    </ul>
+
+    <h3>Priority 3: Review and Consider (~2,000–3,000 contacts)</h3>
+    <ul>
+      <li>No engagement 6–12 months but complete data</li>
+      <li>Low sales activities with no recent engagement</li>
+      <li>“New” status contacts older than 6 months</li>
+    </ul>
+
+    <p><strong>Total Recommended Deletion:</strong> ~5,830–6,830 contacts (30–35%)</p>
+  </div>
+
+  <div class="section">
+    <h2>Retention Criteria</h2>
+    <ul>
+      <li>Engaged within last 180 days</li>
+      <li>Currently in a sequence</li>
+      <li>Connected/Open Deal status</li>
+      <li>High sales activity (>20)</li>
+      <li>C-level execs with complete data</li>
+      <li>Created within last 90 days</li>
+      <li>High-value titles with complete info</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Action Plan</h2>
+    <h3>Immediate (This Week)</h3>
+    <ul>
+      <li>Export & delete hard-bounced emails</li>
+      <li>Delete unsubscribed contacts</li>
+      <li>Backup full database</li>
+      <li>Document deletion criteria</li>
+    </ul>
+
+    <h3>Short-term (Next 30 Days)</h3>
+    <ul>
+      <li>Review Priority 2 for deletion</li>
+      <li>Run re-engagement campaign</li>
+      <li>Enrich data for key contacts</li>
+    </ul>
+
+    <h3>Long-term (Next Quarter)</h3>
+    <ul>
+      <li>Implement hygiene process</li>
+      <li>Setup automation rules</li>
+      <li>Create lead scoring system</li>
+      <li>Establish data quality standards</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Key Insights & Recommendations</h2>
+    <h3>Database Diversity</h3>
+    <p>Over 6,600 unique titles suggest either a very broad market or lack of ICP definition.</p>
+
+    <h3>Engagement Crisis</h3>
+    <p>Only 11.9% of contacts are recently engaged. Over 70% show no activity in the past 6 months.</p>
+
+    <h3>Automation Opportunity</h3>
+    <p>~80% never enrolled in sequences, revealing a huge opportunity for nurture campaigns.</p>
+  </div>
+
+  <div class="section">
+    <h2>Expected Outcomes After Cleanup</h2>
+    <ul>
+      <li>Improved email deliverability</li>
+      <li>Higher engagement rates</li>
+      <li>Reduced CRM costs</li>
+      <li>Better sales focus</li>
+      <li>More accurate reporting</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Final Recommendation</h2>
+    <p>Clean the database in phases, starting with Priority 1 contacts. Expect to remove ~30–35% of contacts, improving your CRM health, engagement, and operational focus.</p>
+  </div>
+</body>
+</html>
